@@ -36,6 +36,9 @@ project-management-db/
 ├── docs/
 │   ├── description-01.pdf
 │   ├── database_design-02.pdf
+│   ├── queries-05.pdf
+│   ├── functions-06.pdf
+│   ├── project-management.pdf
 │   └── docx_format/
 │       ├── description-01.docx
 │       ├── database_design-02.docx
